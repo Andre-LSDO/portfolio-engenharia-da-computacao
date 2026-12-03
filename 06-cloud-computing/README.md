@@ -1,26 +1,24 @@
-# Cloud Computing | Hybrid Cloud Architecture
+# Cloud Computing | Infraestrutura e confiabilidade
 
-Estudo de caso profissional — versão pública resumida.
+Estudo de caso profissional — versão pública, com detalhes operacionais omitidos.
 
-## Objetivo
-Investigar arquitetura híbrida para reduzir latência percebida por usuários brasileiros, preservando a continuidade de um sistema existente.
+## Desafio
+Avaliar a evolução de uma infraestrutura em nuvem considerando continuidade de serviço, desempenho, segurança e custo, sem interromper a operação existente.
 
-## Tecnologias
-Oracle Cloud Infrastructure, Linux, ARM64, Render, Cloudflare, GitHub Actions, redes virtuais e PostgreSQL.
+## Competências aplicadas
+- Fundamentos de Linux, computação em nuvem e redes virtuais.
+- Versionamento e automação de rotinas com Git e CI/CD.
+- Separação entre ambientes de teste e produção.
+- Avaliação de riscos, critérios de homologação, monitoramento e recuperação.
+- Interpretação de métricas de desempenho sem confundir benchmarks isolados com latência real.
 
-```mermaid
-flowchart TD
-  U[Usuários] --> E[Camada de acesso]
-  E --> P[Aplicação existente]
-  E -. Candidato a homologação .-> C[Serviço regional]
-  P --> D[Banco autoritativo]
-```
+## Evidências técnicas
+O relatório interno de engenharia registra preparação de infraestrutura, verificações de acesso e automação de provisionamento. Uma melhoria de arquitetura foi estudada, mas sua implantação e o ganho de latência em produção não foram confirmados no recorte documentado.
 
-## Abordagem
-Separar homologação e produção; planejar provisionamento com tentativas limitadas, monitoramento e rollback; medir latência antes de migrar.
+O projeto também documenta testes de recuperação de banco de dados em ambiente isolado com dados fictícios, incluindo verificação da integridade dos dados restaurados.
 
-## Estado
-No relatório de 01/12/2026 havia preparação de infraestrutura e automação, mas nenhuma instância regional em execução nem redução de latência real confirmadas. Migração é hipótese a validar.
+## Limites da publicação
+Não são divulgados fornecedores em uso por componente, topologia real, regiões, endereços, parâmetros de recursos, configurações de segurança, mecanismos de contingência ou plano de migração. O código e as evidências operacionais detalhadas permanecem privados.
 
 ## English
-Public case study of a hybrid-cloud migration plan. Infrastructure preparation and automation documented; regional production deployment and latency improvement unconfirmed.
+Professional case study on cloud infrastructure, deployment automation, reliability, monitoring and validation. Infrastructure preparation and isolated recovery tests were documented; production latency improvements remain unconfirmed. Operational details are intentionally withheld.
