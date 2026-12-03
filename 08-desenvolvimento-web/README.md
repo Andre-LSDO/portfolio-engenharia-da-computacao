@@ -1,17 +1,23 @@
 # Desenvolvimento web | Institutional Website
 
-Estudo de caso de uma vitrine institucional para comércio musical.
+Estudo de caso de presença digital para comércio musical.
 
-## Escopo
-Apresentação da empresa, catálogo público, categorias de produtos e canais de contato e venda.
+## Objetivo
+Oferecer um ponto público de informação sobre a empresa, seus produtos e canais de contato e venda, com navegação organizada.
 
 ## Competências
-Organização da informação, navegação, canais comerciais, domínio, DNS, HTTPS e publicação web.
+- Levantamento de requisitos e organização de conteúdo.
+- Estrutura de páginas institucionais e navegação por categorias.
+- Conceitos de domínio, DNS, HTTPS e publicação web.
+- Revisão de experiência de navegação e integração de canais públicos.
 
 ## Evidência pública
-[JB Musical](https://www.jbmusical.com.br/)
+[Site institucional da JB Musical](https://www.jbmusical.com.br/)
 
-Código proprietário e detalhes internos não publicados. Contribuição individual e capturas revisadas a detalhar.
+O endereço acima é a vitrine pública. A avaliação de recrutadores pode se limitar à experiência de navegação disponível ao visitante.
+
+## Confidencialidade
+Não se divulgam código-fonte proprietário, painéis internos, endpoints administrativos, fontes de dados, lógica de catálogo, estratégias comerciais, métricas privadas ou infraestrutura. Capturas futuras devem mostrar apenas páginas públicas, sem sessões autenticadas ou dados pessoais.
 
 ## English
-Institutional website and public showcase with commercial-channel links, domain configuration and HTTPS deployment.
+Institutional website and public showcase for a music retailer. Skills include information architecture, navigation, public-channel integration, domain configuration and HTTPS deployment. Internal implementation and business strategy are excluded.
