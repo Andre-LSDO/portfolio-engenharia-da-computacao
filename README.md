@@ -1,2 +1,29 @@
-# portfolio-engenharia-da-computacao
-Computer Engineering Portfolio | Hardware, IoT, Embedded Systems, Electronics, Cloud Computing and Automation
+# Portfólio de Engenharia da Computação
+
+**Hardware · IoT · Sistemas embarcados · Eletrônica · Cloud · Automação**
+
+Estudante de Engenharia da Computação na FMU, com interesse em sistemas físicos, microcontroladores e integração entre hardware, software e serviços em nuvem.
+
+Este portfólio reúne estudos acadêmicos e experiências profissionais. A documentação foi organizada com assistência de IA; cada projeto distingue evidências, simulação, implementação e limitações. A contribuição individual será detalhada conforme os registros originais forem revisados.
+
+## Projetos
+
+| Projeto | Área | Evidência disponível |
+|---|---|---|
+| [Energia Inteligente](01-energia-inteligente/README.md) | IoT / eletrônica | Relatório e simulação |
+| [Driver PWM isolado](02-eletronica-analogica-pwm/README.md) | Eletrônica de potência | Relatório de grupo e simulação |
+| [Microcontroladores e IoT](03-microcontroladores-iot/README.md) | Sistemas embarcados | Artigo acadêmico |
+| [Robô Otto](04-robo-otto/README.md) | Robótica | Registro preliminar |
+| [Carrinho autônomo](05-carrinho-autonomo/README.md) | Robótica | Registro preliminar |
+| [Cloud Computing](06-cloud-computing/README.md) | Infraestrutura | Estudo de caso |
+| [Integração de marketplaces](07-integracao-de-marketplaces/README.md) | Automação / APIs | Estudo de caso |
+| [Desenvolvimento web](08-desenvolvimento-web/README.md) | Web | Vitrine pública |
+
+## Conhecimentos e ferramentas
+Arduino, sensores, PWM, KiCad, ngspice, REST, OAuth, Git/GitHub, Linux, PostgreSQL e computação em nuvem. Níveis de autonomia variam conforme a tecnologia.
+
+## English
+Computer Engineering student portfolio focused on hardware, embedded systems, IoT, electronics, cloud infrastructure and automation. This repository presents academic studies and public-safe professional case studies. Original documents and source files are pending review; simulation results are not represented as physical measurements.
+
+## Publicação responsável
+Não são publicados registros acadêmicos pessoais, credenciais, dados de clientes, relatórios internos ou código proprietário. Os projetos preliminares não representam entregas concluídas.
