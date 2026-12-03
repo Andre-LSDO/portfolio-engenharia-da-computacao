@@ -18,7 +18,6 @@ Este portfólio reúne estudos acadêmicos e experiências profissionais. A docu
 | [Cloud Computing](06-cloud-computing/README.md) | Infraestrutura | Estudo de caso |
 | [Integração de marketplaces](07-integracao-de-marketplaces/README.md) | Automação / APIs | Estudo de caso |
 | [Desenvolvimento web](08-desenvolvimento-web/README.md) | Web | Vitrine pública |
-
 | [LEDs sequenciais](09-leds-sequenciais/README.md) | GPIO | Vídeo e código transcrito |
 | [Automação com LDR](10-automacao-ldr/README.md) | Sensores / ADC | Dois vídeos e código transcrito |
 | [Acionamento de buzzer](11-acionamento-buzzer/README.md) | Atuadores | Vídeo de montagem |
@@ -30,7 +29,7 @@ Este portfólio reúne estudos acadêmicos e experiências profissionais. A docu
 Arduino, sensores, PWM, KiCad, ngspice, REST, OAuth, Git/GitHub, Linux, PostgreSQL e computação em nuvem. Níveis de autonomia variam conforme a tecnologia.
 
 ## English
-Computer Engineering student portfolio focused on hardware, embedded systems, IoT, electronics, cloud infrastructure and automation. This repository presents academic studies and public-safe professional case studies. Original documents and source files are pending review; simulation results are not represented as physical measurements.
+Computer Engineering student portfolio focused on hardware, embedded systems, IoT, electronics, cloud infrastructure and automation. This repository presents academic studies and public-safe professional case studies. Some Arduino sketches have been recovered from source evidence; original media and full reports are pending publication. Simulation results are not represented as physical measurements.
 
 ## Publicação responsável
 Não são publicados registros acadêmicos pessoais, credenciais, dados de clientes, relatórios internos ou código proprietário. Os projetos preliminares não representam entregas concluídas.
