@@ -21,5 +21,8 @@ Pesquisa técnica, comparação de arquiteturas, seleção de plataformas e comu
 ## Evidência
 Artigo original localizado em PDF e Word; publicação integral depende de remoção do registro acadêmico e revisão de citações.
 
+## Evidência complementar
+Duas fotografias recuperadas (1000115338 e 1000115339.jpg) mostram verso e frente de Arduino Uno R3 com ATmega328P em encapsulamento DIP. São registros de hardware; as atividades práticas relacionadas estão nas pastas 09–12. Upload das imagens pendente.
+
 ## English
 Literature-based comparative study of 8051, Arduino Uno, Arduino Nano and ESP32 for embedded systems and IoT, not a hardware benchmark.
