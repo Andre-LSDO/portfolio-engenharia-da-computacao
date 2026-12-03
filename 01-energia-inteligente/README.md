@@ -20,6 +20,9 @@ flowchart LR
 ## Evidência e limitações
 O relatório de 26/10/2026 registra simulação em três condições de luminosidade. O LED representa uma lâmpada; o sistema não mede economia real de energia nem fornece leitura calibrada em lux. Circuito de baixa tensão, não conectar diretamente à rede elétrica.
 
+## Revisão técnica
+O map(leitura, 0, 1023, 100, 0) pressupõe ADC decrescente com o aumento de luz. Confirmar a polaridade do módulo em bancada. O [experimento LDR de laboratório](../10-automacao-ldr/README.md) usa um limiar de ADC em outro circuito, portanto não deve ser comparado diretamente com essa porcentagem. No LCD 16x2, limitar mensagens a 16 caracteres para evitar escrita fora da área visível. Essas são recomendações, não mudanças silenciosas no firmware recuperado.
+
 ## Competências
 Leitura analógica, sensores, controle com histerese, interfaces I²C, simulação, documentação e sustentabilidade.
 
