@@ -24,7 +24,7 @@ O relatório de 26/10/2026 registra simulação em três condições de luminosi
 Leitura analógica, sensores, controle com histerese, interfaces I²C, simulação, documentação e sustentabilidade.
 
 ## Documentação
-Relatório, apresentação e documentação extensionista localizados. Arquivos originais, fotos e código ainda não publicados; dependem de revisão de privacidade e recuperação das versões.
+Relatório, apresentação e documentação extensionista localizados. Fotos e documentos integrais ainda dependem de revisão de privacidade. O [firmware Arduino](firmware/energia_inteligente/energia_inteligente.ino) foi transcrito do código original reproduzido nas páginas 4–5 do relatório de 26/10/2026; compilação não reexecutada. Requer Wire e LiquidCrystal_I2C. Endereço I²C 0x27. O pacote Wokwi original ainda não foi recuperado.
 
 ## English
 Educational automatic-lighting prototype using an Arduino Nano, light sensor, hysteresis and LCD. Simulation evidence exists; actual energy savings were not measured.
