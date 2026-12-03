@@ -14,7 +14,7 @@ Este portfólio reúne estudos acadêmicos e experiências profissionais. A docu
 | [Driver PWM isolado](02-eletronica-analogica-pwm/README.md) | Eletrônica de potência | Relatório de grupo e simulação |
 | [Microcontroladores e IoT](03-microcontroladores-iot/README.md) | Sistemas embarcados | Artigo acadêmico |
 | [Robô Otto](04-robo-otto/README.md) | Robótica | Fotos de montagem recuperadas |
-| [Carrinho autônomo](05-carrinho-autonomo/README.md) | Robótica | Vídeo de montagem recuperado; autonomia não verificada |
+| [Carrinho autônomo](05-carrinho-autonomo/README.md) | Robótica | Vídeo de montagem e firmware de referência identificado; autonomia não verificada |
 | [Cloud Computing](06-cloud-computing/README.md) | Infraestrutura | Estudo de caso |
 | [Integração de marketplaces](07-integracao-de-marketplaces/README.md) | Automação / APIs | Estudo de caso |
 | [Desenvolvimento web](08-desenvolvimento-web/README.md) | Web | Vitrine pública |
@@ -22,6 +22,7 @@ Este portfólio reúne estudos acadêmicos e experiências profissionais. A docu
 | [Automação com LDR](10-automacao-ldr/README.md) | Sensores / ADC | Dois vídeos e código transcrito |
 | [Acionamento de buzzer](11-acionamento-buzzer/README.md) | Atuadores | Vídeo de montagem |
 | [Monitoramento DHT11](12-monitoramento-dht11/README.md) | Sensores ambientais | Vídeo e leituras seriais |
+| [Decodificador BCD 8051](13-decodificador-bcd-8051/README.md) | Assembly / arquitetura | Relatório e capturas de depuração |
 
 [Revisão técnica e rastreabilidade](REVISAO-TECNICA.md): correções, evidências e limitações. As mídias estão identificadas, ainda não carregadas no repositório. Os sketches transcritos não foram recompilados nesta revisão.
 
