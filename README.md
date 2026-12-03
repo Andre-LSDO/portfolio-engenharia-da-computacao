@@ -23,6 +23,10 @@ Este portfólio reúne estudos acadêmicos e experiências profissionais. A docu
 | [Acionamento de buzzer](11-acionamento-buzzer/README.md) | Atuadores | Vídeo de montagem |
 | [Monitoramento DHT11](12-monitoramento-dht11/README.md) | Sensores ambientais | Vídeo e leituras seriais |
 | [Decodificador BCD 8051](13-decodificador-bcd-8051/README.md) | Assembly / arquitetura | Relatório e capturas de depuração |
+| [Arquitetura de computadores](14-arquitetura-computadores/README.md) | Memória / Assembly | Atividade acadêmica e revisão |
+| [Modelagem POO](15-modelagem-poo/README.md) | UML / modelagem | Trabalho conceitual em grupo |
+
+[Formação complementar](formacao-complementar/README.md): módulos, palestras e materiais de estudo, separados dos projetos.
 
 [Revisão técnica e rastreabilidade](REVISAO-TECNICA.md): correções, evidências e limitações. As mídias estão identificadas, ainda não carregadas no repositório. Os sketches transcritos não foram recompilados nesta revisão.
 
