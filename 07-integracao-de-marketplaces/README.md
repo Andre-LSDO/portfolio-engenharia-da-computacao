@@ -1,27 +1,42 @@
-# Integração de marketplaces | Marketplace Integration
+# Integração de sistemas | Business Systems Integration
 
-Estudo de caso profissional — documentação pública sem código proprietário.
+Estudo de caso de engenharia de software aplicado ao varejo musical. Versão pública, sem código ou regras de negócio proprietárias.
 
-## Problema
-Reduzir fragmentação na gestão de pedidos, catálogo, estoque e logística.
+## Contexto
+A operação comercial utiliza diferentes canais digitais. O projeto busca reduzir tarefas repetitivas e facilitar a consulta e organização de informações operacionais, mantendo controle e rastreabilidade.
 
-## Escopo
-REST, OAuth, webhooks, sincronização de catálogo e estoque, importação de pedidos, agendamento, monitoramento e tratamento de falhas.
+## Competências e tecnologias
+- Integração de sistemas por APIs REST, conceitos de OAuth e webhooks.
+- Python, aplicações web e bancos de dados relacionais (PostgreSQL).
+- Automação de tarefas, validação de dados e tratamento de erros.
+- Levantamento de requisitos, documentação técnica e acompanhamento de testes.
+- Git, revisão de alterações, CI/CD, monitoramento e recuperação de dados.
 
+## Ciclo de engenharia
 ```mermaid
 flowchart LR
-  A[Marketplaces] --> B[Integração]
-  B --> C[Regras e validação]
-  C --> D[(Banco relacional)]
-  C --> E[Painel]
-  F[Agendador] --> B
+  A[Requisitos] --> B[Implementação]
+  B --> C[Testes]
+  C --> D[Revisão]
+  D --> E[Implantação controlada]
+  E --> F[Validação e aprendizado]
+  F --> A
 ```
+Diagrama genérico de processo de engenharia; não representa a arquitetura ou o fluxo interno da empresa.
 
-## Engenharia
-Versionamento, revisão de alterações, testes, logs, backups e implantação. Implementação, homologação e ativação são estados distintos.
+## Evidências técnicas selecionadas
+Um ciclo documentado de evolução do sistema registrou 18 pull requests integrados e 18 implantações concluídas. São resultados do projeto, não uma alegação de autoria individual de todas as mudanças ou ativação de todas as funcionalidades.
 
-## Privacidade
-Código, dados comerciais, credenciais, métricas internas e detalhes de produção não publicados. Contribuições individuais serão detalhadas com base em evidências verificáveis.
+- **Desempenho:** um benchmark sintético de uma etapa de renderização registrou redução superior a 90% no tempo mediano. O teste não incluiu acesso a banco de dados, rede ou cold start. Não representa a velocidade total do site ou um ganho confirmado em produção.
+- **Qualidade e segurança:** teste de backup e restauração executado com dados fictícios em ambiente separado; conferência de integridade e rejeição de condições inválidas documentadas. Não constitui validação de recuperação da base de produção.
+- **Aprendizado com falhas:** uma primeira tentativa de restauração apresentou erro de configuração de conexão; após diagnóstico e correção, uma nova tentativa foi aprovada no laboratório.
+- **Entrega controlada:** integração de código, implantação, homologação e ativação são estados distintos. Recursos ainda não homologados não são apresentados como operacionais.
+
+## Participação e autoria
+A documentação descreve o trabalho do projeto e o envolvimento em levantamento de necessidades, avaliação de decisões, acompanhamento técnico e validação, com assistência de IA no desenvolvimento e na documentação. Não atribui todo o código ou todos os testes ao estudante individualmente.
+
+## Confidencialidade
+Não são publicados código proprietário, regras comerciais, fluxos internos, integrações específicas de parceiros, métricas comerciais, configurações de produção, credenciais, dados de clientes ou planos de produto. Os resultados técnicos acima são agregados e restritos ao escopo explicitado.
 
 ## English
-Public overview of a business integration project covering marketplace APIs, synchronization and automation. Proprietary implementation remains private.
+Professional retail software case study covering requirements, API integration, automation, version control, deployment and software quality. A documented engineering cycle recorded 18 merged pull requests and 18 completed deployments. An isolated rendering benchmark improved by over 90%; this is not an end-to-end production latency claim. Synthetic-data recovery tests and troubleshooting were documented. Proprietary implementation, operational policies and commercial data remain private.
