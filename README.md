@@ -13,11 +13,18 @@ Este portfólio reúne estudos acadêmicos e experiências profissionais. A docu
 | [Energia Inteligente](01-energia-inteligente/README.md) | IoT / eletrônica | Relatório e simulação |
 | [Driver PWM isolado](02-eletronica-analogica-pwm/README.md) | Eletrônica de potência | Relatório de grupo e simulação |
 | [Microcontroladores e IoT](03-microcontroladores-iot/README.md) | Sistemas embarcados | Artigo acadêmico |
-| [Robô Otto](04-robo-otto/README.md) | Robótica | Registro preliminar |
-| [Carrinho autônomo](05-carrinho-autonomo/README.md) | Robótica | Registro preliminar |
+| [Robô Otto](04-robo-otto/README.md) | Robótica | Fotos de montagem recuperadas |
+| [Carrinho autônomo](05-carrinho-autonomo/README.md) | Robótica | Vídeo de montagem recuperado; autonomia não verificada |
 | [Cloud Computing](06-cloud-computing/README.md) | Infraestrutura | Estudo de caso |
 | [Integração de marketplaces](07-integracao-de-marketplaces/README.md) | Automação / APIs | Estudo de caso |
 | [Desenvolvimento web](08-desenvolvimento-web/README.md) | Web | Vitrine pública |
+
+| [LEDs sequenciais](09-leds-sequenciais/README.md) | GPIO | Vídeo e código transcrito |
+| [Automação com LDR](10-automacao-ldr/README.md) | Sensores / ADC | Dois vídeos e código transcrito |
+| [Acionamento de buzzer](11-acionamento-buzzer/README.md) | Atuadores | Vídeo de montagem |
+| [Monitoramento DHT11](12-monitoramento-dht11/README.md) | Sensores ambientais | Vídeo e leituras seriais |
+
+[Revisão técnica e rastreabilidade](REVISAO-TECNICA.md): correções, evidências e limitações. As mídias estão identificadas, ainda não carregadas no repositório. Os sketches transcritos não foram recompilados nesta revisão.
 
 ## Conhecimentos e ferramentas
 Arduino, sensores, PWM, KiCad, ngspice, REST, OAuth, Git/GitHub, Linux, PostgreSQL e computação em nuvem. Níveis de autonomia variam conforme a tecnologia.
